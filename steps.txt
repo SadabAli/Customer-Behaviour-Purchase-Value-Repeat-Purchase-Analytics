@@ -1,0 +1,12 @@
+Downloading the original dataset from Harvard Dataverse.
+Setting up the project folders and Python environment.
+Importing and inspecting the CSV files.
+Understanding and cleaning the data using Python.
+Setting up PostgreSQL and importing the cleaned data.
+Performing SQL analysis for all six business questions.
+Performing Python EDA and analytical work.
+Conducting 2–3 justified statistical tests.
+Creating visualisations and RFM segmentation.
+Building the two Power BI dashboard pages.
+Interpreting findings and preparing business recommendations.
+Creating the final report and GitHub documentation.
