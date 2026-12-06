@@ -16,4 +16,7 @@ Step 13: Prepare the final project report and GitHub documentation (Pending)
  
   
    
-    
+--------------------------------------Dashboard-----------------------------
+Business question: How does purchase activity and observed purchase value change over time?
+
+Recommended visual: Line chart.
