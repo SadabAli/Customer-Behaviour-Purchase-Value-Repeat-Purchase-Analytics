@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project analyzes the original **Open E-commerce 1.0 – Amazon Purchase Histories** dataset to understand customer purchasing behaviour, observed purchase value, product and category performance, purchasing trends, repeat-purchase patterns, and customer segments.
+This project analyzes the original **Amazon Purchase Histories** dataset to understand customer purchasing behaviour, observed purchase value, product and category performance, purchasing trends, repeat-purchase patterns, and customer segments.
 
 The project follows an end-to-end data analytics workflow using **Python, PostgreSQL, and Power BI**. It includes data preparation, data quality checks, database loading, analytical measures, and an interactive two-page dashboard.
 
