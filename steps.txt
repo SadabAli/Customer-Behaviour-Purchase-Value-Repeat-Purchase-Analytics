@@ -4,13 +4,9 @@ Step 3: Import and inspect the CSV files (Completed)
 Step 4: Perform data quality assessment and cleaning using Python (Completed)
 Step 5: Perform Python EDA: purchasing behaviour, spending, categories and trends (Core analysis completed)
 Step 6: Perform RFM analysis and customer segmentation (Completed)
-Step 7: Set up PostgreSQL and import the cleaned dataset (Next)
-Step 8: Perform SQL analysis for all six business questions (Pending)
-Step 9: Conduct 2–3 justified statistical tests using Python (Pending)
-Step 10: Create relevant visualisations and finalise analytical findings (Pending)
-Step 11: Build the two Power BI dashboard pages (Pending)
-Step 12: Develop business insights and recommendations (Pending)
-Step 13: Prepare the final project report and GitHub documentation (Pending)
+Step 7: Build the two Power BI dashboard pages (Completed)
+Step 8: Develop business insights and recommendations (Pending)
+Step 9: Prepare the final project report and GitHub documentation (Pending)
  
 
  
