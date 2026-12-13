@@ -9,7 +9,37 @@ Step 8: Develop business insights and recommendations (Pending)
 Step 9: Prepare the final project report and GitHub documentation (Pending)
  
 
+ ----------------------------------------------Data set---------------------------
+ The purchase table helps us analyse:
+- Product performance.
+- Category performance.
+- Purchase activity.
+- Monthly and yearly trends.
+- Purchase value.
+The customer profile table helps us analyse:
+- Customer spending.
+- Customer purchasing behaviour.
+- Multiple-date and single-date purchasing.
+- RFM segmentation.
+- Customer-level comparisons.
+
  
+  
+   
+    
+     
+RFM-related columns
+These columns were created specifically for customer segmentation.
+Column	                                                           Meaning
+rfm_reference_date	                                                Fixed date used to calculate recency.
+rfm_recency                                                     	Number of days since the account's last recorded purchase within the RFM period.
+rfm_frequency	                                                    Number of purchase records within the RFM period.
+rfm_monetary	                                                    Total observed purchase value within the RFM period.
+r_score	Score                                                       assigned based on recency.
+f_score	Score                                                       assigned based on frequency.
+m_score	Score                                                       assigned based on monetary value.
+rfm_score	                                                        Combined RFM score.
+rfm_segment	                                                        Final customer segment: Lower, Middle or Higher RFM.
   
    
 --------------------------------------Dashboard-----------------------------
